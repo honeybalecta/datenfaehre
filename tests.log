@@ -1,0 +1,23 @@
+test_falsches_passwort (test_ablauf.Ablauf.test_falsches_passwort) ... ok
+test_ftp_klartext_alles (test_ablauf.Ablauf.test_ftp_klartext_alles) ... ok
+test_liste_ohne_mlsd_und_ohne_size (test_ablauf.Ablauf.test_liste_ohne_mlsd_und_ohne_size) ... ok
+test_lokale_ansicht (test_ablauf.Ablauf.test_lokale_ansicht) ... ok
+test_server_ohne_tls_fragt_nach (test_ablauf.Ablauf.test_server_ohne_tls_fragt_nach) ... ok
+test_servermanager_speichern (test_ablauf.Ablauf.test_servermanager_speichern) ... ok
+test_tls_explizit (test_ablauf.Ablauf.test_tls_explizit) ... ok
+test_tls_implizit (test_ablauf.Ablauf.test_tls_implizit) ... ok
+test_zertifikat_abgelehnt (test_ablauf.Ablauf.test_zertifikat_abgelehnt) ... ok
+test_passwort_und_papierkorb (test_kern.Kern.test_passwort_und_papierkorb) ... ok
+test_pfade_und_groessen (test_kern.Kern.test_pfade_und_groessen) ... ok
+test_schnellverbindung (test_kern.Kern.test_schnellverbindung) ... ok
+test_server (test_kern.Kern.test_server) ... ok
+test_verzeichnislisten (test_kern.Kern.test_verzeichnislisten) ... ok
+test_falsches_passwort (test_sftp.Sftp.test_falsches_passwort) ... paramiko.transport ERROR Socket exception: An existing connection was forcibly closed by the remote host (10054)
+ok
+test_sftp_alles (test_sftp.Sftp.test_sftp_alles) ... paramiko.transport ERROR Socket exception: An existing connection was forcibly closed by the remote host (10054)
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 6.506s
+
+OK

@@ -1,0 +1,329 @@
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.1
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Program Files (x86)\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+Parsing [Languages] section, line 31
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\German.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 31
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\German.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 34
+Parsing [Icons] section, line 44
+Parsing [Icons] section, line 45
+Parsing [InstallDelete] section, line 41
+Parsing [Run] section, line 49
+Parsing [Run] section, line 51
+Parsing [UninstallRun] section, line 54
+Parsing [Files] section, line 37
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\Datenfaehre.exe
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-console-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-datetime-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-debug-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-fibers-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-fibers-l1-1-1.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-file-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-file-l1-2-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-file-l2-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-handle-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-heap-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-interlocked-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-kernel32-legacy-l1-1-1.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-libraryloader-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-localization-l1-2-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-memory-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-namedpipe-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-processenvironment-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-processthreads-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-processthreads-l1-1-1.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-profile-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-rtlsupport-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-string-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-synch-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-synch-l1-2-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-sysinfo-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-sysinfo-l1-2-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-timezone-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-core-util-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-conio-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-convert-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-environment-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-filesystem-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-heap-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-locale-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-math-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-process-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-runtime-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-stdio-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-string-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-time-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\api-ms-win-crt-utility-l1-1-0.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\app-version.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\base_library.zip
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\datenfaehre.ico
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\libcrypto-3.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\libffi-8.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\libssl-3.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pyexpat.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\python3.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\python312.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\select.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\ucrtbase.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\unicodedata.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\VCRUNTIME140.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\VCRUNTIME140_1.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_asyncio.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_bz2.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_cffi_backend.cp312-win_amd64.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_ctypes.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_decimal.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_elementtree.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_hashlib.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_lzma.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_multiprocessing.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_overlapped.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_queue.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_socket.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_ssl.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_uuid.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\_wmi.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\bcrypt\_bcrypt.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\hostfxr.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\mono.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\netfx.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\py.typed
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\types.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\hostfxr.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\mono.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\netfx.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\dlls\amd64\ClrLoader.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\dlls\amd64\ClrLoader.pdb
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\dlls\x86\ClrLoader.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\ffi\dlls\x86\ClrLoader.pdb
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\util\clr_error.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\util\coreclr_errors.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\util\find.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\util\hostfxr_errors.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\util\runtime_spec.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader\util\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader-0.3.1.dist-info\INSTALLER
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader-0.3.1.dist-info\METADATA
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader-0.3.1.dist-info\RECORD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader-0.3.1.dist-info\top_level.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader-0.3.1.dist-info\WHEEL
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\clr_loader-0.3.1.dist-info\licenses\LICENSE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography\hazmat\bindings\_rust.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\INSTALLER
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\METADATA
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\RECORD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\REQUESTED
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\WHEEL
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\licenses\LICENSE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\licenses\LICENSE.APACHE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\licenses\LICENSE.BSD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\sboms\cryptography-rust.cyclonedx.json
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\cryptography-51.0.1.dist-info\sboms\sbom.json
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\invoke-3.0.3.dist-info\entry_points.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\invoke-3.0.3.dist-info\INSTALLER
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\invoke-3.0.3.dist-info\METADATA
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\invoke-3.0.3.dist-info\RECORD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\invoke-3.0.3.dist-info\top_level.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\invoke-3.0.3.dist-info\WHEEL
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\invoke-3.0.3.dist-info\licenses\LICENSE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\nacl\py.typed
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\nacl\_sodium.pyd
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\agent.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\auth_handler.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\auth_strategy.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\ber.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\buffered_pipe.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\channel.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\client.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\common.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\compress.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\config.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\ecdsakey.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\ed25519key.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\file.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\hostkeys.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\kex_curve25519.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\kex_ecdh_nist.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\kex_gex.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\kex_group1.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\kex_group14.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\kex_group16.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\kex_gss.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\message.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\packet.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\pipe.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\pkey.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\primes.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\proxy.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\rsakey.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\server.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\sftp.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\sftp_attr.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\sftp_client.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\sftp_file.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\sftp_handle.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\sftp_server.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\sftp_si.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\ssh_exception.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\ssh_gss.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\transport.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\util.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\win_openssh.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\win_pageant.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\_winapi.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko-4.0.0.dist-info\INSTALLER
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko-4.0.0.dist-info\METADATA
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko-4.0.0.dist-info\RECORD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko-4.0.0.dist-info\REQUESTED
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko-4.0.0.dist-info\top_level.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko-4.0.0.dist-info\WHEEL
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\paramiko-4.0.0.dist-info\licenses\LICENSE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet\runtime\Python.Runtime.deps.json
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet\runtime\Python.Runtime.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet\runtime\Python.Runtime.xml
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet\_pyinstaller\hook-clr.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet\_pyinstaller\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\entry_points.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\INSTALLER
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\METADATA
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\RECORD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\top_level.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\WHEEL
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\licenses\AUTHORS.md
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pythonnet-3.2.1.dist-info\licenses\LICENSE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\entry_points.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\INSTALLER
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\METADATA
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\RECORD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\REQUESTED
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\top_level.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\WHEEL
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\pywebview-6.2.1.dist-info\licenses\LICENSE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\INSTALLER
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\METADATA
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\RECORD
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\REQUESTED
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\top_level.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\WHEEL
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\licenses\LICENSE
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\setuptools\_vendor\jaraco\text\Lorem ipsum.txt
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\ui\app.css
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\ui\app.js
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\ui\index.html
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\errors.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\event.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\guilib.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\http.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\localization.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\menu.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\models.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\py.typed
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\screen.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\state.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\util.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\window.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\_version.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\dom\classlist.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\dom\dom.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\dom\element.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\dom\event.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\dom\propsdict.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\dom\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\js\api.js
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\js\customize.js
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\js\finish.js
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\js\state.js
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\js\lib\dom_json.js
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\js\lib\polyfill.js
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\Microsoft.Web.WebView2.Core.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\Microsoft.Web.WebView2.WinForms.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\pywebview-android.jar
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\WebBrowserInterop.x64.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\WebBrowserInterop.x86.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\runtimes\win-arm64\native\WebView2Loader.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\runtimes\win-x64\native\WebView2Loader.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\lib\runtimes\win-x86\native\WebView2Loader.dll
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\cef.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\cocoa.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\edgechromium.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\gtk.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\mshtml.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\qt.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\win32.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\winforms.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\app.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\base.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\event.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jclass\app.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jclass\content.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jclass\net.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jclass\os.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jclass\view.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jclass\webkit.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jclass\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jinterface\pywebview.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jinterface\view.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jinterface\webkit.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\platforms\android\jinterface\__init__.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\__pyinstaller\hook-webview.py
+   Compressing: D:\a\datenfaehre\datenfaehre\windows\..\dist\Datenfaehre\_internal\webview\__pyinstaller\__init__.py
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (6.391 sec). Resulting Setup program filename is:
+D:\a\datenfaehre\datenfaehre\dist\Datenfaehre-Setup-1.0.0.exe

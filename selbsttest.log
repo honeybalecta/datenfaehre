@@ -1,0 +1,39 @@
+{
+ "version": "1.0.0",
+ "schritte": [
+  {
+   "name": "Bibliotheken",
+   "ok": true,
+   "wert": "paramiko 4.0.0, cryptography 51.0.1"
+  },
+  {
+   "name": "Passwort verschlüsseln",
+   "ok": true,
+   "wert": "dpapi:"
+  },
+  {
+   "name": "Oberfläche vorhanden",
+   "ok": true,
+   "wert": [
+    "app.css",
+    "app.js",
+    "index.html"
+   ]
+  },
+  {
+   "name": "Papierkorb",
+   "ok": true,
+   "wert": "ok"
+  },
+  {
+   "name": "Server und Zustand",
+   "ok": true,
+   "wert": {
+    "lokal": "C:\\Users\\runneradmin",
+    "eintraege": 13,
+    "orte": 9
+   }
+  }
+ ],
+ "ok": true
+}
