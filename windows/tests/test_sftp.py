@@ -9,8 +9,24 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import logging  # noqa: E402
+
 from datenfaehre.werk import Werk  # noqa: E402
-from test_ablauf import warte  # noqa: E402
+from test_ablauf import warte as _warte  # noqa: E402
+
+logging.basicConfig(level=logging.WARNING, format="%(name)s %(levelname)s %(message)s")
+logging.getLogger("paramiko").setLevel(logging.INFO)
+AKTUELL = {"werk": None}
+
+
+def warte(bedingung, sekunden=20.0, was=""):
+    """Wie in test_ablauf, zeigt beim Scheitern aber das Nachrichtenprotokoll des Programms."""
+    try:
+        _warte(bedingung, sekunden, was)
+    except AssertionError as e:
+        werk = AKTUELL["werk"]
+        zeilen = [f"  {art}: {text}" for _, art, text in (werk._log[-40:] if werk else [])]
+        raise AssertionError(f"{e}\nProtokoll:\n" + "\n".join(zeilen)) from None
 
 try:
     from sftpserver import SftpTestserver
@@ -35,6 +51,7 @@ class Sftp(unittest.TestCase):
         self.server = SftpTestserver(self.fern)
         self.werk = Werk(self.daten)
         self.werk.lokal_oeffnen(str(self.lokal))
+        AKTUELL["werk"] = self.werk
 
     def tearDown(self):
         self.werk.abbrechen()
