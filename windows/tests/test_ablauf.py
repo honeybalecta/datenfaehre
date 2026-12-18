@@ -148,6 +148,7 @@ class Ablauf(unittest.TestCase):
         self.werk.einstellung("vorhanden", "ueberspringen")
         self.werk.einreihen("runter", ["groß.bin"], True)
         self.fertig()
+        warte(lambda: any(e.name == "groß.bin" for e in self.werk.lokal), was="lokale Liste aufgefrischt")
         self.werk.einreihen("hoch", ["groß.bin"], True)   # Größe kommt hier aus der Verzeichnisliste
         self.fertig()
         self.assertEqual([a.status for a in self.werk.schlange], ["fertig", "uebersprungen"])

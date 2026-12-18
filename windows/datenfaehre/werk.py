@@ -617,11 +617,11 @@ class Werk:
                     alt.trennen()
                 except Exception:  # noqa: BLE001
                     pass
+            self.lokal_aktualisieren()   # erst die lokale Liste, dann „fertig“ melden – sonst fehlt Heruntergeladenes kurz in der Ansicht
             with self.sperre:
                 self.arbeitet, self.tempo = False, 0
                 self.schlange_rev += 1
             system.wach(False)
-            self.lokal_aktualisieren()
             self.fern_aktualisieren()
 
     def _zaehler(self, a: Auftrag, start: int) -> Callable[[int], None]:

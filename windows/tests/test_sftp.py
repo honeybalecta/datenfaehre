@@ -15,7 +15,7 @@ from datenfaehre.werk import Werk  # noqa: E402
 from test_ablauf import warte as _warte  # noqa: E402
 
 logging.basicConfig(level=logging.WARNING, format="%(name)s %(levelname)s %(message)s")
-logging.getLogger("paramiko").setLevel(logging.INFO)
+logging.getLogger("paramiko").setLevel(logging.DEBUG)
 AKTUELL = {"werk": None}
 
 
