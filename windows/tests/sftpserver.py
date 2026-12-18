@@ -153,7 +153,7 @@ class SftpTestserver:
                 t.add_server_key(self.schluessel)
                 t.set_subsystem_handler("sftp", SFTPServer, _dateien(self.wurzel))
                 t.start_server(server=_Anmeldung(self.benutzer, self.passwort))
+                # Den Kanal nicht mit accept() abholen: die Leitung hält ihn sonst nur schwach fest und er schließt sich sofort
                 self.leitungen.append(t)
-                threading.Thread(target=t.accept, args=(30,), daemon=True).start()
             except Exception:  # noqa: BLE001
                 pass
