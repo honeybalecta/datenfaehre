@@ -6,3 +6,10 @@ android/local.properties
 .idea/
 build.log
 out/
+build/
+dist/
+ci/
+__pycache__/
+*.pyc
+tests.log
+gh-fehler.txt

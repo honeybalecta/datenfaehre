@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenfähre</title>
+<link rel="stylesheet" href="app.css">
+<script>/*START*/</script>
+</head>
+<body>
+<div id="menueleiste" class="menueleiste" role="menubar"></div>
+<div id="werkzeuge" class="werkzeuge" role="toolbar" aria-label="Werkzeugleiste"></div>
+
+<form id="schnell" class="schnell" autocomplete="off">
+  <label for="s-host">Server:</label><input id="s-host" class="feld breit" spellcheck="false">
+  <label for="s-benutzer">Benutzername:</label><input id="s-benutzer" class="feld" spellcheck="false">
+  <label for="s-passwort">Passwort:</label><input id="s-passwort" class="feld" type="password">
+  <label for="s-port">Port:</label><input id="s-port" class="feld schmal" inputmode="numeric" maxlength="5">
+  <button type="submit" class="knopf">Verbinden</button><button type="button" id="s-liste" class="knopf pfeil" title="Gespeicherte Server" aria-label="Gespeicherte Server"></button>
+</form>
+
+<div id="log" class="log" tabindex="0" aria-label="Nachrichtenprotokoll"></div>
+<div class="teiler waag" data-teiler="log"></div>
+
+<div id="fenster" class="fenster">
+  <section class="seite" data-seite="lokal" aria-label="Lokale Dateien">
+    <div class="pfadzeile"><label for="p-lokal">Lokal:</label><input id="p-lokal" class="feld" spellcheck="false"><button type="button" class="knopf pfeil" data-orte="lokal" title="Ordner auswählen" aria-label="Ordner auswählen"></button></div>
+    <div class="kopf"></div>
+    <div class="liste" tabindex="0"></div>
+    <div class="fuss"></div>
+  </section>
+  <div class="teiler senk" data-teiler="mitte"></div>
+  <section class="seite" data-seite="fern" aria-label="Dateien auf dem Server">
+    <div class="pfadzeile"><label for="p-fern">Server:</label><input id="p-fern" class="feld" spellcheck="false"><button type="button" class="knopf pfeil" data-orte="fern" title="Zuletzt geöffnet" aria-label="Zuletzt geöffnet"></button></div>
+    <div class="kopf"></div>
+    <div class="liste" tabindex="0"></div>
+    <div class="fuss"></div>
+  </section>
+</div>
+
+<div class="teiler waag" data-teiler="schlange"></div>
+<div id="schlange" class="schlange">
+  <div class="kopf schlangenkopf"><span>Lokale Datei</span><span class="mitte">Richtung</span><span>Datei auf dem Server</span><span class="rechts">Größe</span><span>Status</span></div>
+  <div id="schlangenliste" class="liste" tabindex="0"></div>
+  <div id="reiter" class="reiter" role="tablist"></div>
+</div>
+
+<div id="statuszeile" class="statuszeile"><span id="st-links"></span><span id="st-rechts"></span></div>
+<div id="schicht"></div>
+<script src="app.js"></script>
+</body>
+</html>

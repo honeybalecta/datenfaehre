@@ -18,7 +18,30 @@ lokale Ansicht und Server-Ansicht, darunter die Warteschlange.
   Anhalten, Erneut versuchen und Leeren. Übertragungen laufen im Hintergrund weiter.
 - Unbekannte Zertifikate und Serverschlüssel werden mit Fingerabdruck zur Bestätigung vorgelegt und danach gemerkt.
 
-## Aufbau
+## Windows
+
+Dasselbe Programm für Windows 10 und 11 liegt unter `windows/`: Menüleiste, Werkzeugleiste, Schnellverbindung,
+Nachrichtenprotokoll, lokale Ansicht und Server-Ansicht nebeneinander, Warteschlange. Bedienung mit Maus und Tastatur:
+Doppelklick öffnet oder überträgt, Rechtsklick öffnet das Kontextmenü, Strg/Umschalt wählt mehrere Einträge,
+Ziehen von einem Fenster ins andere überträgt, Entf löscht (lokal in den Papierkorb), F2 benennt um, F5 aktualisiert.
+Passwörter liegen mit dem Windows-Datenschutz (DPAPI) verschlüsselt unter `%APPDATA%\Datenfaehre`.
+
+```
+windows/datenfaehre/
+  modell.py       Datentypen, Pfad- und Formatierungshilfen, Schnellverbindung
+  verbindung.py   FTP/FTPS (ftplib) und SFTP (paramiko), Zertifikats- und Schlüsselprüfung
+  werk.py         Zustand und Abläufe: Verbindung, beide Dateiansichten, Warteschlange, Profile
+  server.py       lokaler Server (nur 127.0.0.1) zwischen Programm und Oberfläche
+  system.py       Windows-Eigenes: DPAPI, Papierkorb, Laufwerke, bekannte Ordner
+  app.py          Programmfenster (pywebview / Edge WebView2), Selbsttest
+windows/ui/       Oberfläche (HTML, CSS, JavaScript)
+windows/tests/    Tests gegen eingebaute FTP-, FTPS- und SFTP-Testserver; ui_vorschau.py bedient die Oberfläche im Browser
+```
+
+Tests lokal: `python -m unittest discover -s windows/tests` (SFTP-Tests laufen nur mit installiertem paramiko).
+Oberfläche ansehen: `python windows/tests/ui_vorschau.py <ordner>` (braucht playwright).
+
+## Aufbau (Android)
 
 ```
 android/app/src/main/java/de/honeybalecta/datenfaehre/
@@ -35,3 +58,8 @@ android/app/src/main/java/de/honeybalecta/datenfaehre/
 Alles läuft über GitHub Actions; jede Änderung unter `android/` auf `main` baut neu und legt die APK im Release
 `v<version.txt>` ab. Signiert wird mit dem festen Schlüssel `android/keystore/release.p12`; das Passwort steht im
 Secret `ANDROID_KEYSTORE_PASSWORD`. Log jedes Laufs: Zweig `ci-log-android`.
+
+Windows: jede Änderung unter `windows/` baut den Installer `Datenfaehre-Setup-<windows/version.txt>.exe` (PyInstaller,
+Inno Setup, Installation pro Benutzer:in ohne Adminrechte) und legt ihn im Release `windows-v<version>` ab. Der Lauf
+führt vorher die Tests und einen Selbsttest des gebauten Programms aus, installiert es und fotografiert das Fenster;
+Bericht und Foto: Zweig `ci-log-windows`.

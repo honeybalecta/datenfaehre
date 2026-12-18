@@ -1,0 +1,127 @@
+name: Windows-Programm bauen
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["windows/**", ".github/workflows/build-windows.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-windows
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version
+        shell: pwsh
+        run: |
+          $v = (Get-Content windows/version.txt -Raw).Trim()
+          "DF_VERSION=$v" >> $env:GITHUB_ENV
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r windows/requirements.txt pyinstaller
+          New-Item -ItemType Directory -Force build, ci | Out-Null
+          Set-Content -Path build/app-version.txt -Value $env:DF_VERSION -NoNewline
+
+      - name: Tests (FTP, FTP über TLS und SFTP gegen eingebaute Testserver)
+        shell: bash
+        run: |
+          python -m unittest discover -s windows/tests -v 2>&1 | tee tests.log
+          exit ${PIPESTATUS[0]}
+
+      - name: Programm bauen (PyInstaller)
+        shell: pwsh
+        run: |
+          pyinstaller --noconfirm --clean windows/datenfaehre.spec 2>&1 | Tee-Object -FilePath build.log
+          if (-not (Test-Path dist\Datenfaehre\Datenfaehre.exe)) { throw "PyInstaller hat keine EXE erzeugt" }
+
+      - name: Selbsttest des gebauten Programms
+        shell: pwsh
+        run: |
+          $p = Start-Process dist\Datenfaehre\Datenfaehre.exe -ArgumentList "--selbsttest", "$pwd\ci\selbsttest.json" -PassThru
+          $null = $p.Handle
+          if (-not $p.WaitForExit(300000)) { $p.Kill(); throw "Selbsttest hängt" }
+          Get-Content ci\selbsttest.json -ErrorAction SilentlyContinue | Tee-Object -FilePath ci\selbsttest.log
+          if ($p.ExitCode -ne 0) { throw "Selbsttest fehlgeschlagen (Code $($p.ExitCode))" }
+
+      - name: Installer bauen (Inno Setup)
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "C:\Program Files (x86)\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" windows\installer.iss | Tee-Object -FilePath ci\iscc.log
+          if ($LASTEXITCODE -ne 0) { throw "Inno Setup fehlgeschlagen" }
+          Get-ChildItem dist\*.exe | Format-Table Name, Length
+
+      - name: Installieren, Fenster öffnen, fotografieren
+        id: fenster
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          $log = "ci\fenster.log"
+          $setup = (Get-ChildItem dist\Datenfaehre-Setup-*.exe | Select-Object -First 1).FullName
+          $p = Start-Process $setup -ArgumentList "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/SP-", "/LOG=$pwd\ci\installation.log" -PassThru
+          $null = $p.Handle; $p.WaitForExit()
+          "Installer: Code $($p.ExitCode)" | Tee-Object -FilePath $log -Append
+          $exe = "$env:LOCALAPPDATA\Programs\Datenfaehre\Datenfaehre.exe"
+          if (-not (Test-Path $exe)) { throw "Datenfähre nicht installiert" }
+          Get-ItemProperty "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\{089C6663-5C54-4A34-B8D1-9A9C23AF9343}_is1" |
+            Select-Object DisplayName, DisplayVersion, InstallLocation | Format-List | Out-String | Tee-Object -FilePath $log -Append
+          Start-Process $exe
+          Start-Sleep -Seconds 30
+          Get-Process Datenfaehre -ErrorAction SilentlyContinue | Format-Table Id, MainWindowTitle | Out-String | Tee-Object -FilePath $log -Append
+          & windows\tools\bildschirmfoto.ps1 "$pwd\ci\1-fenster.png" | Tee-Object -FilePath $log -Append
+          Get-Content "$env:APPDATA\Datenfaehre\datenfaehre.log" -ErrorAction SilentlyContinue | Out-File ci\programm.log
+          $laeuft = @(Get-Process Datenfaehre -ErrorAction SilentlyContinue)
+          Stop-Process -Name Datenfaehre -Force -ErrorAction SilentlyContinue
+          if ($laeuft.Count -eq 0) { throw "Datenfähre ist nach dem Start nicht mehr gelaufen" }
+
+      - name: Bericht im Zweig ci-log-windows ablegen
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/ci_log.sh windows "${{ job.status }} fenster=${{ steps.fenster.outcome }}" tests.log build.log ci/*
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Datenfaehre-Windows
+          path: dist/Datenfaehre-Setup-*.exe
+          compression-level: 0
+
+      - name: Als Release veröffentlichen
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="windows-v$DF_VERSION"
+          FILE=$(ls dist/Datenfaehre-Setup-*.exe | head -1)
+          NOTES="Für Windows 10 und 11. FTP, FTP über TLS und SFTP. Beim ersten Start fragt Windows eventuell nach („Der Computer wurde durch Windows geschützt“): Weitere Informationen › Trotzdem ausführen."
+          : > gh-fehler.txt
+          for i in 1 2 3 4; do
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              gh release upload "$TAG" "$FILE" --clobber 2>gh-fehler.txt && break
+            else
+              gh release create "$TAG" "$FILE" --title "Datenfähre für Windows $DF_VERSION" --notes "$NOTES" --latest=false 2>gh-fehler.txt && break
+            fi
+            echo "::warning::Release-Versuch $i: $(tr '\n' ' ' < gh-fehler.txt)"
+            sleep 15
+          done
+          gh release view "$TAG" >/dev/null 2>&1 || { echo "::error::Release $TAG fehlt: $(tr '\n' ' ' < gh-fehler.txt)"; exit 1; }
+          gh release view "$TAG" --json assets --jq '.assets[].name'
